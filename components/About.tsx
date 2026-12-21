@@ -69,7 +69,7 @@ const About: React.FC = () => {
                   </p>
                   
                   <p className="text-slate-100 text-sm md:text-base lg:text-lg font-medium">
-                    Minha expertise abrange todo o ciclo de vida do software, desde testes manuais até arquiteturas complexas de automação Web/Mobile e core bancário em Mainframe (Vision Plus). Minha missão é garantir que cada linha de código resista aos testes mais rigorosos antes de chegar ao usuário final.
+                    Minha expertise abrange todo o ciclo de vida do software, de testes manuais a arquiteturas complexas de automação Web, Mobile e API — hoje com Playwright em TypeScript acelerado por IA (Devin) — e core bancário em Mainframe (Vision Plus). Minha missão é garantir que cada linha de código resista aos testes mais rigorosos antes de chegar ao usuário final.
                   </p>
                 </div>
                 </div>
