@@ -3,7 +3,7 @@ import React from 'react';
 import { Skill } from '../types';
 
 const skills: Skill[] = [
-  { label: 'AUTOMAÇÃO', value: 'Cypress, Selenium & Appium', icon: 'fas fa-robot', color: 'text-primary' },
+  { label: 'AUTOMAÇÃO', value: 'Playwright TypeScript + IA (Devin), Selenium & Appium', icon: 'fas fa-robot', color: 'text-primary' },
   { label: 'MAINFRAME', value: 'Vision Plus & TSO', icon: 'fas fa-terminal', color: 'text-secondary' },
   { label: 'PAGAMENTOS', value: 'ISO 8583 & EMV', icon: 'fas fa-credit-card', color: 'text-accent' },
   { label: 'ESTRATÉGIA', value: 'QA Sênior & Liderança', icon: 'fas fa-chess-knight', color: 'text-green-400' },
