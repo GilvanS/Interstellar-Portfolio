@@ -4,6 +4,26 @@ import { Project } from '../types';
 
 const projects: Project[] = [
   {
+    id: '0a',
+    title: 'AUTOMAÇÃO COM IA — CASE BRQ',
+    description: 'Framework de automação Playwright em TypeScript integrado a agentes de IA para a área de cartões de um grande banco privado. O especialista percorre a jornada uma única vez e o agente registra o aprendizado para os ciclos seguintes. Case público: 67% menos tempo de execução de testes (de ~90 para ~30 minutos).',
+    tech: 'PLAYWRIGHT / TYPESCRIPT / IA',
+    image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=800&h=500',
+    icon: 'fas fa-robot',
+    color: 'primary',
+    demo: 'https://www.linkedin.com/posts/thallesalvim_linkedincreatorsbrq-qualityengineering-activity-7518751269633802240-yFML'
+  },
+  {
+    id: '0b',
+    title: 'GERENCIADOR DE MASSAS COM IA',
+    description: 'Painel local para gerenciar massas de teste sem planilha gigante: cenários, execução, validação com aprovação humana, relatórios e histórico de evidências, criado com apoio de IA para o dia a dia de QA em meios de pagamento.',
+    tech: 'IA / TEST DATA / QA',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800&h=500',
+    icon: 'fas fa-database',
+    color: 'secondary',
+    demo: '#'
+  },
+  {
     id: '1',
     title: 'FINTECH BANK APP',
     description: 'Plataforma bancária digital completa com foco em segurança transacional, processamento em tempo real e experiência do usuário premium. Desenvolvido com arquitetura escalável.',
